@@ -1,0 +1,11 @@
+{
+ "format": "lw-data-1",
+ "repo": "tapeppe/lost",
+ "resource_version": 1006,
+ "build": "20261211_180823",
+ "tag": "data-1006-20261211_180823",
+ "created_at": "2026-12-15 18:16:26",
+ "data_url": "https://github.com/tapeppe/lost/releases/download/data-1006-20261211_180823/data.zip",
+ "size": 15679898,
+ "sha256": "252ca8c2c83602fbc8cd4e3bd5b733be23b46b7d8ce32aac8e6f2c263a7cf2ce"
+}
