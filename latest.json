@@ -4,14 +4,14 @@
  "resource_version": 1006,
  "build": "20261211_180823",
  "tag": "data-1006-20261211_180823",
- "created_at": "2026-12-16 04:41:41",
- "data_url": "https://gcore.jsdelivr.net/gh/tapeppe/lost@daef5f823374d3c8271997a636c986df62a11f63/data.zip",
+ "created_at": "2026-12-17 09:03:32",
+ "data_url": "https://gcore.jsdelivr.net/gh/tapeppe/lost@3e4b39e32d8a1d9650f753106c484dc57b0336f1/data.zip",
  "latest_url": "https://github.com/tapeppe/lost/releases/latest/download/latest.json",
- "size": 15759922,
- "sha256": "375d2029c636571f11d4ddaa6b8289a8324c8440514d77e1696acca4fb868294",
+ "size": 15763873,
+ "sha256": "964945886a27dd8cebed91b15113c8146e8174fc3fb58270e372208f10d1fcf5",
  "fallback_urls": [
-  "https://testingcf.jsdelivr.net/gh/tapeppe/lost@daef5f823374d3c8271997a636c986df62a11f63/data.zip",
+  "https://testingcf.jsdelivr.net/gh/tapeppe/lost@3e4b39e32d8a1d9650f753106c484dc57b0336f1/data.zip",
   "https://github.com/tapeppe/lost/releases/download/data-1006-20261211_180823/data.zip"
  ],
- "commit": "daef5f823374d3c8271997a636c986df62a11f63"
+ "commit": "3e4b39e32d8a1d9650f753106c484dc57b0336f1"
 }
